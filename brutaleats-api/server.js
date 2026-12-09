@@ -24,7 +24,7 @@ app.get('/api/health', (req, res) => {
 try {
   await mongoose.connect(process.env.MONGODB_URI);
   console.log('MongoDB connected');
-  app.listen(PORT, () => console.log(`Server: http://localhost:${PORT}`));
+  app.listen(PORT, () => console.log(`Server: http://localhost:3000`));
 } catch (error) {
   console.error('MongoDB connection failed:', error.message);
   process.exit(1);
